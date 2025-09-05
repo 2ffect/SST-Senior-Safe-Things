@@ -1,0 +1,20 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env/OS/IDE
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Node (있다면)
+node_modules/
