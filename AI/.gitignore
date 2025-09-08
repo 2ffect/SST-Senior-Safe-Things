@@ -6,6 +6,9 @@ __pycache__/
 *.pyo
 *.pyd
 *.egg-info/
+/venv/
+/**/venv/
+**/__pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
