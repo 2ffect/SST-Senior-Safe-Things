@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c89d96e0bba578954dd59aa10c10c62508e90df7fadb835fcb86b48d5dd0f837
-size 4265
+Base path: '/home/bmj426/Unity/Hub/Editor/6000.2.2f1/Editor/Data', plugins path '/home/bmj426/Unity/Hub/Editor/6000.2.2f1/Editor/Data/PlaybackEngines'
+Cmd: initializeCompiler
+
+Unhandled exception: Protocol error - failed to read magic number. Error code 0x80000004 (Not connected). (transferred 0/4)
+
+Quitting shader compiler process
