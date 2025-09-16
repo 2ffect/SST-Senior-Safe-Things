@@ -1,12 +1,3 @@
-// tailwind.config.js (ESM)
-export default {
-  content: ['./index.html', './src/**/*.{ts,tsx}'],
-  theme: {
-    extend: {
-      height: { dvh: '100dvh' },
-      colors: { brand: { 50: '#f5f7ff', 500: '#3b82f6', 600: '#2563eb' } },
-      boxShadow: { nav: '0 -4px 12px rgba(0,0,0,0.06)' },
-    },
-  },
-  plugins: [],
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4cc2b7e29016af7ad78c20f0131323b976c5159a45d31922a81b7b1dd5235a3d
+size 640
