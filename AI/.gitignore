@@ -1,23 +1,55 @@
 # Python
-venv/
-.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
-/venv/
-/**/venv/
-**/__pycache__/
+.installed.cfg
+*.egg
 
-# Jupyter
-.ipynb_checkpoints/
+# Virtual Environment
+venv/
+env/
+ENV/
 
-# Env/OS/IDE
-.env
-.DS_Store
+# Model files (S3에 있으므로 로컬에서 제외)
+.cache/
+model/
+gpu_training_package/.cache/
+
+# Logs
+*.log
+logs/
+
+# Generated files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Node (있다면)
-node_modules/
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
