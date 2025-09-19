@@ -1,15 +1,3 @@
-# src/config.py
-from pydantic import BaseSettings
-
-class Settings(BaseSettings):
-    backend_url: str = "http://localhost:8000"
-    model_local_dir: str = "./models"
-    ens_warn_threshold: float = 0.6
-    ens_danger_threshold: float = 1.0
-    tick_seconds: int = 10
-
-    class Config:
-        env_file = ".env"
-        env_file_encoding = "utf-8"
-
-settings = Settings()
+version https://git-lfs.github.com/spec/v1
+oid sha256:957e29121bc8d030131e292486cbd1e90ab9414530ff9c08f3a273944569ad89
+size 889
