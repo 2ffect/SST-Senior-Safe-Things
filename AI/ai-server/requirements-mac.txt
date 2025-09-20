@@ -1,12 +1,15 @@
 fastapi==0.112.2
-uvicorn[standard]==0.30.6
+uvicorn[standard]==0.30.6   # macOS: uvloop/httptools/watchfiles 사용
 pydantic==2.8.2
+pydantic-settings==2.10.1
 numpy==1.26.4
 pandas==2.2.2
-scikit-learn==1.5.1
+scikit-learn==1.7.2
 joblib==1.4.2
 requests==2.32.3
 boto3==1.35.20
 python-dotenv==1.0.1
 loguru==0.7.2
-pydantic-settings==2.5.2
+# 경고 보이면 아래 명령어 실행
+certifi==2025.8.3       # TLS 인증서 경고 방지 (REQUESTS_CA_BUNDLE 활용)
+# export REQUESTS_CA_BUNDLE="$(python3 -c 'import certifi; print(certifi.where())')"
