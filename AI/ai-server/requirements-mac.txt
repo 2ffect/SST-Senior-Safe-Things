@@ -13,3 +13,4 @@ loguru==0.7.2
 # 경고 보이면 아래 명령어 실행
 certifi==2025.8.3       # TLS 인증서 경고 방지 (REQUESTS_CA_BUNDLE 활용)
 # export REQUESTS_CA_BUNDLE="$(python3 -c 'import certifi; print(certifi.where())')"
+redis==5.0.8
