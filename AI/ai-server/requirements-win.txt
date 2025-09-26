@@ -1,5 +1,5 @@
 fastapi==0.112.2
-uvicorn==0.30.6             # Windows: uvloop 미지원 → [standard] 제외
+uvicorn==0.30.6
 pydantic==2.8.2
 pydantic-settings==2.10.1
 numpy==1.26.4

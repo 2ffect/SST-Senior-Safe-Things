@@ -1,4 +1,5 @@
 # venv / env files
+venv/
 .venv/
 env/
 *.env
