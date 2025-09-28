@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ace7e6240d022115f07a01b66cef25a9b2f610c0b65220e178902765e4480b9b
-size 756
+gantt
+    title 김복순 어르신의 하루 생활 패턴 비교
+    dateFormat  HH:mm
+    axisFormat %H:%M
+    
+    section 평소 패턴 (Baseline)
+    취침        :         crit, 00:00, 7h
+    기상 및 오전 활동 :         07:00, 2h
+    오전 식사   :         08:30, 1h30m
+    외출        :         10:00, 2h
+    오후 휴식   :         13:00, 3h
+    저녁 식사   :         18:00, 2h
+    TV 시청     :         20:00, 2h30m
+    취침        :         crit, 22:30, 1h30m
+
+    section 오늘의 활동 기록
+    취침        :         done, 00:00, 8h
+    기상 및 오전 활동 :         done, 08:00, 1h
+    오전 식사   :         active, 09:00, 45m
+    외출        :         11:00, 1h
+    오후 휴식   :         14:00, 2h

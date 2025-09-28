@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:af4ca8c3fe48c59d92f976901ec0983d6ef858aaff212953f5cc1a5cb36e6b8c
-size 676
+%%-- 실제 캐싱 정책은 다중 이용자에 대한 패턴 분석 스케줄링 정책에 맞게 구체화할 예정
+graph TD
+    subgraph "AI 가중치 로딩 흐름"
+        A[AI 실행 서버, 특정 어르신 가중치 요청] --> B{Redis 캐시에<br/>가중치 존재?}
+        
+        B -- "✅ Yes (Hit)" --> C["매우 빠르게<br/>Redis에서 가중치 로드"]
+        
+        B -- "❌ No (Miss)" --> D["S3에서<br/>원본 가중치 로드<br/>(상대적으로 느림)"]
+        D --> E["Redis에 가중치 저장<br/>(다음 요청을 위해 캐싱)"]
+        
+        C --> F["가중치를 사용하여<br/>이상치 탐지 수행"]
+        E --> F
+    end

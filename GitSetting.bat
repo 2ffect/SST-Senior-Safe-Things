@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:011389b4608a3829d521cde6116f005886c613e1a19112b1f65bd7fa0af63c8d
-size 522
+@echo off
+cls
+
+echo.===================================================
+echo.      Setting Up Git Commit Template
+echo.===================================================
+echo.
+
+echo.[1/1] Setting up project commit template...
+git config commit.template .gitlab/.gitmessage.txt
+echo.[SUCCESS] Commit template has been set to '.gitlab/.gitmessage.txt'.
+
+echo.
+echo.===================================================
+echo.      Configuration is complete.
+echo.===================================================
+echo.
+pause

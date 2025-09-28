@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b1c1e5a9b895237668b45fab951ca75126b7cc584fb05b118accc96634b3e581
-size 563
+// import { useSearchParams } from 'react-router-dom'
+
+export default function CameraPage() {
+  // const [searchParams] = useSearchParams()
+  // const from = searchParams.get('from')
+
+  return (
+    <div className="h-full bg-gray-50">
+      {/* 카메라 영역 */}
+      <div className="h-full relative bg-gray-100">
+        {/* HTML 파일을 iframe으로 임베드 */}
+        <iframe
+          src="/viewer.html"
+          className="w-full h-full border-0"
+          title="카메라 뷰어"
+          allowFullScreen
+        />
+      </div>
+    </div>
+  )
+}

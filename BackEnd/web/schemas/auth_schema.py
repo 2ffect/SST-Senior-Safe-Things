@@ -1,3 +1,35 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b49a13cd178c1b3e3d678b2737177b052e3f00113ead37b15974c6758f857dfd
-size 682
+from datetime import date
+from pydantic import BaseModel
+from typing import Optional
+
+from common.modules.user_manager import SeniorCreate, SeniorUpdate
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
+
+class LoginResponse(BaseModel):
+    access_token: str
+
+class StaffRegister(BaseModel):
+    full_name: str
+    email: str
+    password: str
+
+class StaffEdit(BaseModel):
+    full_name: Optional[str] = None
+    password: Optional[str] = None
+
+class SeniorRegister(SeniorCreate):
+    pass
+
+class SeniorEdit(SeniorUpdate):
+    full_name: str 
+    address: str 
+    birth_date: date 
+
+class Hub(BaseModel):
+    device_id: str
+
+class ApiKey(BaseModel):
+    api_key: str

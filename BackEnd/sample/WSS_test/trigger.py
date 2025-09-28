@@ -1,3 +1,26 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8b03a117ab3ddef2a17935b558d69a534cf8fbab89e4e68106b7b847f515045f
-size 858
+import httpx
+import asyncio
+
+TARGET_CLIENT_ID = "staff_monitor_1" # 알림을 보낼 대상 클라이언트 ID
+
+async def trigger_connection_request():
+    """
+    백엔드 API를 호출하여 웹소켓 연결 시작을 요청합니다.
+    """
+    url = f"http://localhost:8000/request-connection/{TARGET_CLIENT_ID}"
+    print(f"Sending HTTP request to {url}...")
+    
+    try:
+        async with httpx.AsyncClient() as client:
+            response = await client.post(url)
+            
+            if response.status_code == 200:
+                print(f"Server response: {response.json()}")
+            else:
+                print(f"Error: {response.status_code} - {response.text}")
+
+    except httpx.ConnectError:
+        print("Connection failed. Is the backend server running?")
+
+if __name__ == "__main__":
+    asyncio.run(trigger_connection_request())
