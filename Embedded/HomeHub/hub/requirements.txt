@@ -1,0 +1,7 @@
+paho-mqtt
+python-socketio[client]
+orjson
+aiortc
+opencv-python
+av
+aiohttp
