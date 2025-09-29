@@ -1,15 +1,3 @@
-import enum
-
-class SensorTypeEnum(str, enum.Enum):
-    DOOR_BEDROOM = "door_bedroom"
-    DOOR_BATHROOM = "door_bathroom"
-    DOOR_ENTRANCE = "door_entrance" 
-    DOOR_FRIDGE = "door_fridge" 
-    PIR_BEDROOM = "pir_bedroom"
-    PIR_LIVINGROOM = "pir_livingroom"
-    PIR_BATHROOM = "pir_bathroom"
-    LIGHT_BEDROOM = "light_bedroom"
-    LIGHT_LIVINGROOM = "light_livingroom"
-    LIGHT_BATHROOM = "light_bathroom"
-    POWER_TV = "power_tv"
-    
+version https://git-lfs.github.com/spec/v1
+oid sha256:7c7453cdb1093c41a1ebe41389539fe5384b2fa1af0bdb4775324f7ed036b829
+size 574
